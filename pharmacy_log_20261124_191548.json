@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-24T19:15:48.563223",
+  "messages": [
+    {
+      "role": "user",
+      "text": "I have a repeat prescription I need to pick up."
+    },
+    {
+      "role": "model",
+      "text": "We can"
+    },
+    {
+      "role": "model",
+      "text": " certainly help you with your repeat prescription refill! Please bring along your original prescription or clinic card,"
+    },
+    {
+      "role": "model",
+      "text": " as well as your national ID, when you visit."
+    },
+    {
+      "role": "model",
+      "text": ""
+    },
+    {
+      "role": "user",
+      "text": "How long will it take and what documents do I need"
+    },
+    {
+      "role": "model",
+      "text": "To process"
+    },
+    {
+      "role": "model",
+      "text": " your repeat prescription, you will need to bring your original prescription or clinic card along with your national ID"
+    },
+    {
+      "role": "model",
+      "text": ". Standard prescription processing takes between 15 to 20 minutes."
+    },
+    {
+      "role": "model",
+      "text": ""
+    },
+    {
+      "role": "user",
+      "text": "Are you open Sunday Afternoon"
+    },
+    {
+      "role": "model",
+      "text": "Yes,"
+    },
+    {
+      "role": "model",
+      "text": " Kisumu Pharmacy is open on Sundays from 10:00 AM to 4"
+    },
+    {
+      "role": "model",
+      "text": ":00 PM. We look forward to seeing you!"
+    },
+    {
+      "role": "model",
+      "text": ""
+    }
+  ]
+}
