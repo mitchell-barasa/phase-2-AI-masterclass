@@ -1,0 +1,2 @@
+Day 16 deals with flask basics with practice projects on a shop inventory and the second project is a sample credit company in Eldoret.
+It is a one-off setup and would cost about USD 60 for a hardware shop owner in need of this tool.
